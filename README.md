@@ -1,195 +1,202 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:071B22,45:123D3A,100:28766A&text=NISHAD%20RAVAL&fontColor=F4F7F5&fontSize=58&fontAlignY=38&desc=PYTHON%20%7C%20DATA%20SCIENCE%20%7C%20BUILDING%20IN%20PUBLIC&descAlignY=59&descSize=15&animation=fadeIn" width="100%" alt="Nishad Raval — Python and data science"/>
+# NISHAD RAVAL
+
+### Python Developer in Progress · Data Science Enthusiast · IT Student
+
+**I learn by building. I grow by solving. I keep moving forward.**
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=850&color=8ED6C5&center=true&vCenter=true&width=650&lines=IT+Student+%7C+Curious+Builder;Learning+Python+and+Data+Science;Exploring+AI%2FML+and+Salesforce;Small+steps.+Real+projects.+Consistent+growth." alt="Animated introduction"/>
-</a>
+<a href="https://nishadraval.site"><img src="https://img.shields.io/badge/PORTFOLIO-173D35?style=for-the-badge&logo=googlechrome&logoColor=9FE3CF" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/nishadraval"><img src="https://img.shields.io/badge/LINKEDIN-173D35?style=for-the-badge&logo=linkedin&logoColor=9FE3CF" alt="LinkedIn"/></a>
+<a href="mailto:nishadraval@gmail.com"><img src="https://img.shields.io/badge/EMAIL-173D35?style=for-the-badge&logo=gmail&logoColor=9FE3CF" alt="Email"/></a>
+<a href="https://leetcode.com/u/nishadraval/"><img src="https://img.shields.io/badge/LEETCODE-173D35?style=for-the-badge&logo=leetcode&logoColor=F5C46A" alt="LeetCode"/></a>
 
 <br/><br/>
 
-<a href="https://nishadraval.site"><img src="https://img.shields.io/badge/PORTFOLIO-163B36?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/nishadraval"><img src="https://img.shields.io/badge/LINKEDIN-174F62?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:nishadraval@gmail.com"><img src="https://img.shields.io/badge/EMAIL-34434A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://leetcode.com/u/nishadraval/"><img src="https://img.shields.io/badge/LEETCODE-45402E?style=for-the-badge&logo=leetcode&logoColor=F5C46A" alt="LeetCode"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=NishadRaval&style=flat-square&color=28766A&label=PROFILE+VISITORS" alt="Profile visitors"/>
+<img src="https://komarev.com/ghpvc/?username=NishadRaval&style=flat-square&color=28766A&label=PROFILE+VISITS" alt="Profile visits"/>
 
 </div>
 
 ---
 
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## THE PERSON BEHIND THE CODE
+
+Hey, I'm **Nishad Raval** — a BSc IT (Hons) student at **P. P. Savani University, Surat**, working towards graduating in **May 2028**.
+
+I'm focused on building strong foundations in **Python and data science**, with a growing interest in AI/ML and software development.
+
+I enjoy the process of learning something new, turning it into a small project, and improving it one step at a time.
+
+</td>
+<td width="42%" valign="top">
+
+## CURRENTLY EXPLORING
+
+- 🐍 Python & OOP
+- 🧮 Pandas & data handling
+- 📊 Data analysis & visualisation
+- 🤖 Machine learning foundations
+- ☁️ Salesforce, Apex & LWC
+
+</td>
+</tr>
+</table>
+
+## WHAT I'M WORKING TOWARDS
+
 <div align="center">
 
-### `CURIOUS BY NATURE. BUILDER BY PRACTICE.`
-
-*Learning how to turn ideas, data and code into useful things.*
+| **01 · BUILD** | **02 · ANALYSE** | **03 · UNDERSTAND** | **04 · CREATE** |
+|:---:|:---:|:---:|:---:|
+| Python foundations | Data with Pandas | Machine learning | Useful projects |
 
 </div>
 
-## 01 — A LITTLE ABOUT ME
+---
 
-Hi, I'm **Nishad Raval**, a **BSc IT (Hons) student at P. P. Savani University, Surat**, aiming to graduate in **May 2028**.
-
-I'm currently focused on strengthening my Python fundamentals and growing into data science and AI/ML. I like learning by building, experimenting, solving problems and understanding how things work behind the scenes.
-
-```python
-class Nishad:
-    currently_learning = ["Python", "Pandas", "Data Science", "Salesforce"]
-    exploring = ["NumPy", "Matplotlib", "Machine Learning"]
-    interested_in = ["Data", "AI", "Problem Solving", "Useful Software"]
-
-    motto = "Stay curious. Keep building."
-```
-
-## 02 — WHAT I'M FOCUSED ON
+## SELECTED PROJECTS
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐍 Python</h3>
-      Core concepts, functions, OOP and problem-solving practice. Building a strong foundation before moving deeper into data and AI.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Data Science</h3>
-      Learning Pandas and working towards NumPy, Matplotlib, data cleaning, exploratory data analysis and machine learning.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☕ Java</h3>
-      Practising core Java and object-oriented programming, with an interest in understanding application development.
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Salesforce</h3>
-      Exploring the Salesforce platform, Apex, Lightning Web Components and the developer workflow.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / 🗂️ LADO
+
+**AI-assisted desktop file organiser**
+
+A Windows desktop assistant designed to organise files using AI. Built with a friend; I contributed to the user interface.
+
+`PYTHON` `CUSTOMTKINTER` `SQLITE` `GROQ`
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / 📈 LOAN APPROVAL DASHBOARD
+
+**Turning loan records into insights**
+
+A Power BI dashboard exploring 614 loan applications, with visual insights into approved and rejected applications.
+
+`POWER BI` `DATA VISUALISATION`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / 💸 SPENDSENSE
+
+**A practical personal expense tracker**
+
+An expense tracker with smart categories, dark mode and CSV export.
+
+`MONGODB` `EXPRESS` `REACT` `NODE.JS`
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / 🌐 WEB PRACTICE
+
+**Learning by recreating interfaces**
+
+A personal portfolio and frontend practice projects, including Amazon and Netflix landing-page recreations.
+
+`HTML` `CSS` `RESPONSIVE DESIGN`
+
+</td>
+</tr>
 </table>
 
-## 03 — PROJECTS I'VE BUILT
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗂️ LADO</h3>
-      <strong>An AI-assisted desktop file organiser</strong>
-      <p>A Windows desktop assistant designed to organise files using AI. Built with a friend; I contributed to the user interface.</p>
-      <sub>Python · CustomTkinter · SQLite · Groq</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Loan Approval Dashboard</h3>
-      <strong>Making application data easier to read</strong>
-      <p>A Power BI dashboard exploring 614 loan records and presenting approval and rejection insights.</p>
-      <sub>Power BI · Data Visualisation</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💸 SpendSense</h3>
-      <strong>A practical personal expense tracker</strong>
-      <p>An expense-tracking application with smart categories, dark mode and CSV export.</p>
-      <sub>MERN · MongoDB · Express · React · Node.js</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Web Practice Projects</h3>
-      <strong>Learning through recreating interfaces</strong>
-      <p>Personal portfolio and frontend practice, including Amazon and Netflix landing-page recreations.</p>
-      <sub>HTML · CSS · JavaScript</sub>
-    </td>
-  </tr>
-</table>
+## TECHNOLOGY STACK
 
-## 04 — MY TOOLKIT
-
-<div align="center">
+*Tools I've used, studied or am actively exploring.*
 
 **Programming**
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=light" alt="Python and Java"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-<br/>
+**Data science & analytics**
 
-**Data and Machine Learning**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=222222)
 
-<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn&theme=light" alt="Pandas, NumPy and scikit-learn"/>
+**Databases & tools**
 
-<br/>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-**Databases and Developer Tools**
+**Exploring the Salesforce ecosystem**
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,vscode,postman&theme=light" alt="MySQL, SQLite, MongoDB, Git, GitHub, VS Code and Postman"/>
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex-1798C1?style=flat-square&logo=salesforce&logoColor=white)
+![Lightning Web Components](https://img.shields.io/badge/Lightning_Web_Components-1798C1?style=flat-square&logo=salesforce&logoColor=white)
 
-<br/>
+---
 
-**Platform I'm exploring**
+## THE LEARNING ROADMAP
 
-<img src="https://img.shields.io/badge/Salesforce-0B78B5?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce"/>
+```text
+                  WHERE I AM
+                      │
+                      ▼
+              PYTHON + OOP
+                      │
+                      ▼
+              PANDAS + NUMPY
+                      │
+                      ▼
+           DATA ANALYSIS + EDA
+                      │
+                      ▼
+             MACHINE LEARNING
+                      │
+                      ▼
+             PRACTICAL AI PROJECTS
+```
 
-</div>
+Alongside this path, I'm continuing to learn **Java** and explore **Salesforce development** with Apex and Lightning Web Components.
 
-<sub>These reflect tools I've used or am learning. I'm focused on building real understanding—not just collecting technologies.</sub>
+---
 
-## 05 — THE ROAD AHEAD
+## BEYOND THE SCREEN
 
-<div align="center">
-
-`PYTHON`　→　`DATA ANALYSIS`　→　`MACHINE LEARNING`　→　`AI`
-
-</div>
-
-| Stage | Focus |
+| | |
 |:--|:--|
-| Building now | Python fundamentals, OOP and Pandas |
-| Next up | NumPy, Matplotlib and exploratory data analysis |
-| Growing towards | Machine learning and practical AI projects |
-| Alongside | Java and Salesforce development |
-
-## 06 — GITHUB, IN PROGRESS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=NishadRaval&show_icons=true&hide_border=true&bg_color=0B171B&title_color=8ED6C5&text_color=E5ECEB&icon_color=73BFB1&rank_icon=github" height="170" alt="GitHub overview"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishadRaval&layout=compact&hide_border=true&bg_color=0B171B&title_color=8ED6C5&text_color=E5ECEB" height="170" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=NishadRaval&hide_border=true&background=0B171B&ring=73BFB1&fire=E6B66A&currStreakLabel=8ED6C5&sideLabels=E5ECEB&dates=9AA9B5&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NishadRaval&bg_color=0B171B&color=E5ECEB&line=73BFB1&point=E6B66A&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"/>
-
-</div>
-
-## 07 — BEYOND THE EDITOR
-
-- 🎓 BSc IT (Hons), P. P. Savani University
-- 📍 Surat, Gujarat, India
-- 🧩 I enjoy hands-on learning and solving practical problems.
-- 🌱 Always working to improve my fundamentals, one project at a time.
-- 🤝 Open to connecting, collaborating and learning with other developers.
+| 🎓 **Education** | BSc IT (Hons), P. P. Savani University |
+| 📍 **Based in** | Surat, Gujarat, India |
+| 🧠 **Learning style** | Hands-on practice and real projects |
+| 🎯 **Interests** | Python, data science, AI and software development |
+| 🤝 **Open to** | Learning together, collaboration and new ideas |
 
 ---
 
 <div align="center">
 
-### LET'S CONNECT
+## LET'S CONNECT
 
-**Have an interesting idea, project or learning resource? Say hello.**
+**Good ideas get better when people build together.**
 
-<a href="https://www.linkedin.com/in/nishadraval"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-1E6B62?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="mailto:nishadraval@gmail.com"><img src="https://img.shields.io/badge/DROP_ME_AN_EMAIL-34434A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Nishad"/></a>
+<a href="https://www.linkedin.com/in/nishadraval"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-173D35?style=for-the-badge&logo=linkedin&logoColor=9FE3CF" alt="Connect on LinkedIn"/></a>
+<a href="mailto:nishadraval@gmail.com"><img src="https://img.shields.io/badge/SEND_AN_EMAIL-173D35?style=for-the-badge&logo=gmail&logoColor=9FE3CF" alt="Send an email"/></a>
 
 <br/><br/>
 
-<sub>“Consistency turns curiosity into capability.”</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:28766A,55:123D3A,100:071B22" width="100%" alt="Footer banner"/>
+*“Stay curious. Keep building.”*
 
 </div>
